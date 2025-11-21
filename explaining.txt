@@ -1,0 +1,64 @@
+........theoritical answers 
+
+1-what the code do..
+
+      process_creation.c (fork):
+
+Shows how fork() creates a new child process identical to the parent.
+
+fork() returns:
+
+0 → to the child
+
+child PID → to the parent
+
+-1 → if creation fails
+
+Both processes continue running separately and print different PIDs.
+
+linker1.c + linker2.c (output):
+
+Demonstrates how the linker combines multiple source files.
+
+hello() is defined in linker1.c and called from main() in linker2.c.
+
+Linker resolves the function call and produces an executable that prints:
+“Hello from file1!”
+
+simple.c (simple):
+
+Simple program used to demonstrate the loader.
+
+Loader loads the executable + shared libraries into memory.
+
+ldd can show which shared libraries are used. 
+
+
+2. Job of the Linker
+
+Combines multiple object files into one executable.
+
+Resolves function references between files.
+
+Assigns memory addresses and performs relocation.
+
+Links external libraries.
+
+Produces the final executable file.
+
+
+
+3. Job of the Loader
+
+Loads the program into RAM.
+
+Loads code/data segments.
+
+Links shared libraries at runtime.
+
+Resolves memory addresses needed for execution.
+
+Sets up the runtime environment and starts the program.
+
+
+
